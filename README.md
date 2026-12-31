@@ -2,6 +2,12 @@
 
 A clean, modern C++ implementation of APRS for ESP32 with proper encapsulation, type-safe APIs, and no global state anti-patterns.
 
+## Blog post
+
+- [Building a cheap and standalone ESP32 APRS Tracker](https://jesus.identitylabs.mx/blog/esp32-aprs-tracker/): the three versions of the tracker, and how an APRS packet is built.
+
+The PCB is in [esp32-aprs](https://github.com/jescarri/esp32-aprs).
+
 ## Features
 
 ✅ **Clean Modern API** - No more manual string formatting or global variables  
